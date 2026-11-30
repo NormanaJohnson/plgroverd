@@ -27,7 +27,7 @@
   "homepage": "https://github.com/eugeniodepalo/react-native-gtk4",
   "devDependencies": {
     "@ts-for-gir/lib": "workspace:*",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "prettier": "3.10.1",
     "remeda": "2.62.4",
     "tsup": "9.0.0",
