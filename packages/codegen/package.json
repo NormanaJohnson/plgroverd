@@ -28,7 +28,7 @@
   "devDependencies": {
     "@ts-for-gir/lib": "workspace:*",
     "@types/node": "26.6.11",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "remeda": "2.62.4",
     "tsup": "9.0.0",
     "typescript": "6.0.3"
