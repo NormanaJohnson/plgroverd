@@ -75,6 +75,6 @@
         "cosmiconfig": "10.0.1",
         "inquirer": "15.0.0",
         "tiny-glob": "0.2.9",
-        "yargs": "18.2.0"
+        "yargs": "18.2.1"
     }
 }
